@@ -115,7 +115,7 @@ class CoupleWidgetProvider : AppWidgetProvider() {
                         MoodState("inactive", "Beni unuttun mu?...", "12 saattir güncellenmedi", true)
                     } else {
                         val activePose = if (gTime >= fTime) gPose else fPose
-                        MoodState(activePose, "$gText • $fText", "Dokun ve uygulamayı aç ✨", false)
+                        MoodState(activePose, "G: $gText  |  F: $fText", "Canlı silüet güncellendi 💕", false)
                     }
                 } else {
                     MoodState("energetic", "Gizem & Feridun 💕", "Canlı bağlantı hazır", false)
